@@ -1,4 +1,4 @@
-# Sebastian Garcia
+# Sebastian "Sebs" Garcia
 
 **Senior DevOps Engineer · SAP · Lima, Peru**  
 Actively seeking relocation to Canada 🇨🇦
